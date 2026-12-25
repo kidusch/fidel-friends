@@ -1,6 +1,167 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fidel Friends</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head><body><main>
-<header><img src="icon.png" alt=""><h1>Fidel Friends</h1></header><nav><a href="./">Fidel Friends</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav><div class="card"><p><b>Fidel Friends</b> helps children learn to read and write the Amharic letters (the fidel) through games, words, numbers and stories, with real Amharic voices. Instructions are available in English, French, German, Swedish, Norwegian, Dutch, Italian, Arabic and Hebrew.</p>
-<ul><li>Made for children aged 4–10 and their families</li><li>No ads, no account, no tracking</li><li>Free to try; one purchase unlocks everything for the whole family</li></ul></div>
-<p class="muted">Also by the same developer: <b>Tigrinya Fidel</b>, for learning the Tigrinya letters. These pages apply to both apps.</p>
-<footer>© 2026 Kidus Dejen Yirgu, Geneva, Switzerland · <a href="mailto:kidusdejenyirgu@gmail.com">kidusdejenyirgu@gmail.com</a></footer></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fidel Friends – Learn to read &amp; write Amharic</title>
+<meta name="description" content="Fidel Friends helps children learn to read and write Amharic with letter games, tracing, first words, numbers and stories, all with real Amharic voices. No ads, works offline.">
+<meta property="og:title" content="Fidel Friends – Learn to read &amp; write Amharic">
+<meta property="og:description" content="Letter games, tracing, first words and stories with real Amharic voices. No ads, works offline.">
+<meta property="og:image" content="https://kidusch.github.io/fidel-friends/img/shot1.jpg">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --blue:#3A86BB; --blue-d:#2C6E9E; --ink:#1d2b36; --muted:#5d6b76; --bg:#FFF8EC; --card:#fff; --green:#2E8B57; --orange:#D9822B; --purple:#8E6CC4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Ethiopic","Helvetica Neue",Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  a { color:var(--blue-d); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+  nav.top { display:flex; justify-content:space-between; align-items:center; padding:14px 0; }
+  nav.top .brand { display:flex; align-items:center; gap:10px; font-weight:700; text-decoration:none; color:#fff; }
+  nav.top .brand img { width:36px; height:36px; border-radius:9px; }
+  nav.top .links a { color:#fff; opacity:.9; margin-left:18px; text-decoration:none; font-size:15px; }
+  .hero { background:linear-gradient(180deg,#4F9ACD,var(--blue-d)); color:#fff; padding-bottom:64px; }
+  .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; padding-top:28px; }
+  .hero h1 { font-size:46px; line-height:1.1; margin:0 0 14px; letter-spacing:-.5px; }
+  .hero .am { font-size:22px; opacity:.95; margin:0 0 18px; }
+  .hero p.lead { font-size:19px; margin:0 0 26px; opacity:.95; max-width:34em; }
+  .stores { display:flex; flex-wrap:wrap; gap:12px; }
+  .store { display:inline-flex; flex-direction:column; justify-content:center; min-width:190px; padding:10px 18px; border-radius:12px; background:#111; color:#fff; text-decoration:none; border:1px solid rgba(255,255,255,.25); }
+  .store small { font-size:11px; letter-spacing:.4px; opacity:.75; text-transform:uppercase; }
+  .store b { font-size:19px; }
+  .store.soon { cursor:default; }
+  .badges { margin-top:18px; font-size:14px; opacity:.9; }
+  .video { justify-self:center; }
+  .video video { width:300px; max-width:100%; border-radius:28px; box-shadow:0 20px 50px rgba(0,0,0,.3); display:block; background:#2C6E9E; }
+  section { padding:56px 0; }
+  h2 { font-size:30px; margin:0 0 10px; text-align:center; }
+  .sub { text-align:center; color:var(--muted); margin:0 auto 34px; max-width:40em; }
+  .shots { display:flex; gap:16px; overflow-x:auto; padding:6px 4px 18px; scroll-snap-type:x mandatory; }
+  .shots img { width:210px; flex:0 0 auto; border-radius:18px; box-shadow:0 8px 22px rgba(0,0,0,.12); scroll-snap-align:start; }
+  .features { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .feat { background:var(--card); border-radius:18px; padding:22px; box-shadow:0 2px 10px rgba(0,0,0,.05); }
+  .feat .ic { font-size:30px; }
+  .feat h3 { margin:8px 0 6px; font-size:18px; }
+  .feat p { margin:0; color:var(--muted); font-size:15px; }
+  .band { background:#fff; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+  .box { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,.05); border-radius:18px; padding:24px; }
+  .box h3 { margin-top:0; }
+  .langs { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+  .langs span { background:#fff; border-radius:999px; padding:6px 14px; font-size:14px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+  .cta { background:var(--blue); color:#fff; border-radius:24px; padding:34px; text-align:center; }
+  .cta a.btn { display:inline-block; margin-top:14px; background:#fff; color:var(--blue-d); padding:12px 24px; border-radius:12px; font-weight:700; text-decoration:none; }
+  footer { padding:30px 0 50px; color:var(--muted); font-size:14px; text-align:center; }
+  footer a { margin:0 8px; }
+  @media (max-width:820px) {
+    .hero-grid, .two { grid-template-columns:1fr; }
+    .hero h1 { font-size:36px; }
+    .features { grid-template-columns:1fr 1fr; }
+    nav.top .links a:not(:last-child) { display:none; }
+  }
+  @media (max-width:520px) { .features { grid-template-columns:1fr; } .store { min-width:0; flex:1; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top">
+      <a class="brand" href="./"><img src="icon.png" alt="">Fidel Friends</a>
+      <span class="links"><a href="#features">Features</a><a href="#parents">For parents</a><a href="support.html">Support</a></span>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1>Learn to read &amp; write Amharic</h1>
+        <p class="am" lang="am">ልጆች ፊደልን በጨዋታ ይማራሉ</p>
+        <p class="lead">Fidel Friends helps children learn the Amharic letters with games, tracing, first words, numbers and short stories, all with real Amharic voices. Made for families who want their children to keep their language.</p>
+        <div class="stores">
+          <span class="store soon" title="Coming soon"><small>Coming soon on the</small><b>App Store</b></span>
+          <span class="store soon" title="Coming soon"><small>Coming soon on</small><b>Google Play</b></span>
+        </div>
+        <div class="badges">No ads · No account · Works offline · Free to try</div>
+      </div>
+      <div class="video">
+        <video src="img/promo.mp4" poster="img/poster.jpg" controls playsinline muted loop preload="metadata"></video>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Take a look</h2>
+    <p class="sub">Every letter family, games, words and stories, designed for small fingers.</p>
+    <div class="shots">
+      <img src="img/shot1.jpg" alt="Start screen with levels and badges" loading="lazy">
+      <img src="img/shot2.jpg" alt="All Amharic letter families" loading="lazy">
+      <img src="img/shot3.jpg" alt="Picture game: tap the picture for the word" loading="lazy">
+      <img src="img/shot4.jpg" alt="First words about animals with pictures" loading="lazy">
+      <img src="img/shot5.jpg" alt="A short story read aloud" loading="lazy">
+      <img src="img/shot6.jpg" alt="Badges children earn" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="features" class="band">
+  <div class="wrap">
+    <h2>What children learn</h2>
+    <p class="sub">Short, playful activities that build reading and writing step by step.</p>
+    <div class="features">
+      <div class="feat"><div class="ic">🔤</div><h3>Every letter, every sound</h3><p>All letter families with their 7 vowel forms, each spoken by a native voice.</p></div>
+      <div class="feat"><div class="ic">✏️</div><h3>Tracing</h3><p>A "show me" demo for every letter, then children trace it with their finger.</p></div>
+      <div class="feat"><div class="ic">🧩</div><h3>Letter games</h3><p>Find the letter you hear, same sound, memory, the missing letter and more.</p></div>
+      <div class="feat"><div class="ic">🐘</div><h3>First words</h3><p>Words in themes like animals, food, home and family, with pictures. Build the word yourself.</p></div>
+      <div class="feat"><div class="ic">📖</div><h3>Stories read aloud</h3><p>10 short stories with a question at the end, plus everyday phrases to say out loud.</p></div>
+      <div class="feat"><div class="ic">🔢</div><h3>Numbers &amp; calendar</h3><p>Ethiopian numbers, the days of the week and the months.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="parents">
+  <div class="wrap">
+    <h2>For parents</h2>
+    <p class="sub">Safe, calm and made for the whole family.</p>
+    <div class="two">
+      <div class="box">
+        <h3>Safe for children</h3>
+        <ul>
+          <li>No ads, no account, no tracking</li>
+          <li>Everything stays on the device. Voice recordings are never uploaded</li>
+          <li>Works offline</li>
+          <li>Parents' area behind a grown-up question</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>For the whole family</h3>
+        <ul>
+          <li>Up to 6 child profiles, each with their own progress and badges</li>
+          <li>Free to try. One purchase unlocks everything, no subscription</li>
+          <li>Family Sharing on iPhone and iPad</li>
+          <li>"My name in Amharic": children see and trace their own name</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="text-align:center;margin:36px 0 14px">Instructions in 9 languages</h3>
+    <div class="langs"><span>English</span><span>Français</span><span>Deutsch</span><span>Italiano</span><span>Nederlands</span><span>Svenska</span><span>Norsk</span><span lang="ar">العربية</span><span lang="he">עברית</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2 style="color:#fff">Want to try it before launch?</h2>
+      <p style="margin:0;opacity:.95">We're looking for parents to test Fidel Friends on iPhone and Android. Send us a message, and for Android please include the Gmail address you use on your phone.</p>
+      <a class="btn" href="mailto:kidusdejenyirgu@gmail.com?subject=Fidel%20Friends%20tester">Become a tester</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Coming later from the same developer: <b>Tigrinya Fidel</b>, for learning the Tigrinya letters.</p>
+    <p><a href="privacy.html">Privacy</a>·<a href="support.html">Support</a>·<a href="mailto:kidusdejenyirgu@gmail.com">Contact</a></p>
+    <p>© 2026 Kidus Dejen Yirgu, Geneva, Switzerland</p>
+  </div>
+</footer>
+</body>
+</html>
